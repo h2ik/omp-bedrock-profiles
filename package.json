@@ -1,0 +1,19 @@
+{
+  "name": "omp-bedrock-profiles",
+  "version": "0.1.0",
+  "description": "Register AWS Bedrock application-inference-profile ARNs as named, selectable models in oh-my-pi",
+  "keywords": ["oh-my-pi", "omp", "extension", "aws", "bedrock", "inference-profile"],
+  "license": "MIT",
+  "author": "h2ik",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/h2ik/omp-bedrock-profiles.git"
+  },
+  "type": "module",
+  "omp": {
+    "extensions": ["./src/index.ts"]
+  },
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": "*"
+  }
+}
